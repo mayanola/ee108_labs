@@ -1,0 +1,10 @@
+#vivado ignore
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.srcs/
+
+.DS_Store
