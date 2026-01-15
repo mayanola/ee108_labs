@@ -1,0 +1,9 @@
+1. My implementation consumed 2.49% 
+of the FPGA LUTs (specifially used as logic, 0% of the memory LUTs were used).
+
+422 slices are used, 13300 available.
+
+2. I did not find any latches. I implemented a default case in all my case/casex statements.
+
+3. 
+
